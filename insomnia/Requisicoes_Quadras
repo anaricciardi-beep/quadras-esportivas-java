@@ -1,0 +1,328 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: My first collection
+meta:
+  id: wrk_cc9bbb35df474beb89491def8edac790
+  created: 1795452884172
+  modified: 1796059421990
+  description: ""
+collection:
+  - url: http://localhost:8081/cliente
+    name: Cadastrar Cliente
+    meta:
+      id: req_ad2df46f6e3a478c96971bdc4ad709f3
+      created: 1796059559404
+      modified: 1796067227176
+      isPrivate: false
+      description: ""
+      sortKey: -1796059559405
+    method: POST
+    body:
+      mimeType: application/json
+      text: |
+        
+        {
+          "nome": "ALine",
+          "cpf": "45678901234",
+          "email": "lucas.martins@exemplo.com",
+          "telefone": "35999990004"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8081/cliente
+    name: Listar Clientes
+    meta:
+      id: req_92b7cf3f36b64f45b5fca683ffb21c93
+      created: 1796059747381
+      modified: 1796059811936
+      isPrivate: false
+      description: ""
+      sortKey: -1796059747381
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8081/cliente
+    name: Alterar Cliente
+    meta:
+      id: req_621db3552c43419688ad477996d2d360
+      created: 1796059895728
+      modified: 1796067256029
+      isPrivate: false
+      description: ""
+      sortKey: -1796059895728
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |
+        
+        {
+          "id": 6,
+          "nome": "Maria ",
+          "cpf": "12345678901",
+          "email": "maria.oliveira@exemplo.com",
+          "telefone": "35988887777"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8081/cliente/6
+    name: Deletar Cliente
+    meta:
+      id: req_b79588bcbd4a4d56add4cae01e4d87f0
+      created: 1796060065199
+      modified: 1796067272581
+      isPrivate: false
+      description: ""
+      sortKey: -1796060065199
+    method: DELETE
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - name: Cliente
+    meta:
+      id: fld_a97c19882a334f88a280109df369b649
+      created: 1796060364269
+      modified: 1796060389552
+      sortKey: -1796060364269
+      description: ""
+  - name: Quadras
+    meta:
+      id: fld_484d603306fb4ba1a4c13e718b4bff97
+      created: 1796062589275
+      modified: 1796062589275
+      sortKey: -1796062589275
+      description: ""
+    children:
+      - url: http://localhost:8081/quadra
+        name: Cadastrar Quadra
+        meta:
+          id: req_0451dd876a584896b62e8c22bbbfca3d
+          created: 1796062618326
+          modified: 1796067334194
+          isPrivate: false
+          description: ""
+          sortKey: -1796062618326
+        method: POST
+        body:
+          mimeType: application/json
+          text: |
+            
+            {
+              "nome": "Show Volei",
+              "modalidade": "VOlei",
+              "valorHora": 70.00
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/quadra
+        name: Listar Quadras
+        meta:
+          id: req_8a75695af2f54d138bcbc2fe5632a9b6
+          created: 1796062686326
+          modified: 1796067032167
+          isPrivate: false
+          description: ""
+          sortKey: -1796062686326
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/quadra
+        name: "Alterar Quadra "
+        meta:
+          id: req_56b865537f00495eb944c0789ee5ae52
+          created: 1796062718881
+          modified: 1796067357923
+          isPrivate: false
+          description: ""
+          sortKey: -1796062718881
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |
+            
+            {
+              "id": 7,
+              "nome": "Champions ",
+              "modalidade": "Futsal",
+              "valorHora": 100.00
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/quadra/7
+        name: Deletar Quadra
+        meta:
+          id: req_e15bf5d63aad42aaaaaab864c79b1dc1
+          created: 1796062767318
+          modified: 1796067373900
+          isPrivate: false
+          description: ""
+          sortKey: -1796062767318
+        method: DELETE
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Reserva
+    meta:
+      id: fld_f4f7654c99ed430482331aae5ca03ec6
+      created: 1796063009777
+      modified: 1796063009777
+      sortKey: -1796063009777
+      description: ""
+    children:
+      - url: http://localhost:8081/reserva
+        name: Cadastrar Reserva
+        meta:
+          id: req_2307ef70d7e04af2b4b0f3cb548fb87c
+          created: 1796063014164
+          modified: 1796067414945
+          isPrivate: false
+          description: ""
+          sortKey: -1796063014164
+        method: POST
+        body:
+          mimeType: application/json
+          text: |+
+            
+            {
+              "nome": "Maria Julia",
+              "dataHoraInicio": "2026-12-06T09:00:00",
+              "dataHoraFim": "2026-12-06T10:30:00",
+              "quadra": "Arena Prime"
+            }
+
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/reserva
+        name: Listar Reserva
+        meta:
+          id: req_19db5cece6ac4bf497ce48aba3cbe54e
+          created: 1796063041052
+          modified: 1796067445777
+          isPrivate: false
+          description: ""
+          sortKey: -1796063041052
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/reserva
+        name: Alterar Reserva
+        meta:
+          id: req_6fb37b4ae8e94b6286afc63b6ff973d9
+          created: 1796063059641
+          modified: 1796067449407
+          isPrivate: false
+          description: ""
+          sortKey: -1796063059641
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |
+            
+            {
+            	"id":5,
+              "nome": "Laura Avelar",
+              "dataHoraInicio": "2026-12-05T14:00:00",
+              "dataHoraFim": "2026-12-05T15:00:00",
+              "quadra": "Arena Beach"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/reserva/5
+        name: Deletar Reserva
+        meta:
+          id: req_d24c0d4bff4045489fd3fc1e0aeb7450
+          created: 1796063081874
+          modified: 1796067464975
+          isPrivate: false
+          description: ""
+          sortKey: -1796063081874
+        method: DELETE
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
